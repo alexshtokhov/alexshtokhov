@@ -33,7 +33,7 @@
 ### 🎓 Education
 
 - 🎓 **Taganrog Aviation College named after V.M. Petlyakov**  
-  Bachelor’s Degree in Mechanical Engineering and Computer Science Technology  
+  Bachelor’s Degree in Mechanical Engineering Technology.  
   _Taganrog, Russia_
 
 - 🎓 **Frontend Developer Course - TOO Hexlet**  
