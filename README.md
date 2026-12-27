@@ -71,8 +71,6 @@ I came to infrastructure from frontend and mobile development, so I still read a
 - 💬 Telegram: [@Alex_shtokhov](https://t.me/Alex_shtokhov)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/alex-shtokhov/)
-[![Leetcode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Alex_shtokhov/)
-
 ---
 
 ### 🎓 Education
