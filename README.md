@@ -90,12 +90,3 @@ I came to infrastructure from frontend and mobile development, so I still read a
 
 - 🇷🇺 Russian — Native  
 - 🇺🇸 English — Fluency (C1)
-
----
-
-### 📊 GitHub stats
-
-![Alex's GitHub Stats](https://github-readme-stats.vercel.app/api?username=alexshtokhov&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=alexshtokhov&layout=compact&theme=radical)
-
----
